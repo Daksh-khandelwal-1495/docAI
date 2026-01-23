@@ -1,0 +1,1 @@
+Hey everyone ! this repository will be used to develop an in house document ai understanding platform and my personal goals via this are to learn and implement nice version controls via terminal and then understanding the design structure and architecture involved in creating such a system . 
