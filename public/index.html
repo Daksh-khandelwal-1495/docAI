@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DocAI - Document Q&A Platform</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <!-- Header -->
+    <header>
+      <h1>📄 DocAI Platform</h1>
+      <p>Upload documents and ask questions powered by AI</p>
+    </header>
+
+    <!-- Main Content -->
+    <div class="main-content">
+      <!-- Upload Section -->
+      <section class="upload-section">
+        <h2>Upload Document</h2>
+        <div class="upload-area" id="uploadArea">
+          <input type="file" id="fileInput" accept=".pdf" hidden>
+          <div class="upload-prompt">
+            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+              <polyline points="17 8 12 3 7 8"></polyline>
+              <line x1="12" y1="3" x2="12" y2="15"></line>
+            </svg>
+            <p>Click to upload or drag & drop PDF file</p>
+            <span>Maximum file size: 10MB</span>
+          </div>
+        </div>
+        <div id="uploadStatus" class="status-message"></div>
+        
+        <!-- Uploaded Documents List -->
+        <div class="documents-list" id="documentsList">
+          <h3>Uploaded Documents</h3>
+          <div id="documentsContainer"></div>
+        </div>
+      </section>
+
+      <!-- Chat Section -->
+      <section class="chat-section">
+        <h2>Ask Questions</h2>
+        <div class="chat-container">
+          <div class="messages" id="messagesContainer">
+            <div class="message system">
+              <p>👋 Welcome! Upload a PDF document and start asking questions about its content.</p>
+            </div>
+          </div>
+          <div class="input-area">
+            <input 
+              type="text" 
+              id="questionInput" 
+              placeholder="Ask a question about your documents..."
+              disabled
+            >
+            <button id="askButton" disabled>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <line x1="22" y1="2" x2="11" y2="13"></line>
+                <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
